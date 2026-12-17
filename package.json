@@ -1,18 +1,20 @@
-﻿{
+{
   "name": "@omnedia/ngx-three-globe",
   "description": "A simple component library to create a container with an animated and interactive globe.",
-  "version": "4.1.0",
+  "version": "5.0.0",
+  "exports": {
+    ".": "./public-api.ts",
+    "./browser": "./browser/public-api.ts",
+    "./server": "./server/public-api.ts"
+  },
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
     "three-globe": "^2.42.11",
     "three": "^0.182.0"
   },
   "devDependencies": {
     "@types/three": "^0.182.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false,
   "keywords": [
